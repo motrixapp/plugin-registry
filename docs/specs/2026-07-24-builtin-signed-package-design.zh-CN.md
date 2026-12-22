@@ -15,7 +15,7 @@ Motrix builtin 热更新客户端(motrix-turbo Phase 3)已完整实现但休眠:
 
 ## 2. 仓库足迹(影响范围)
 
-加 `signature` 是 additive-only 的 wire-shape 变更,但按 `CLAUDE.md` 的硬规则必须在三份 vendored 副本 + 其 fixture 间 lockstep 落地:
+加 `signature` 是 additive-only 的 wire-shape 变更,但按 [`AGENTS.md`](../../AGENTS.md#hard-rules) 的硬规则必须在三份 vendored 副本 + 其 fixture 间 lockstep 落地:
 
 | 仓库 | 文件 | 改动 |
 |------|------|------|
