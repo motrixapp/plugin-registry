@@ -15,7 +15,7 @@ The Motrix builtin hot-update client (motrix-turbo Phase 3) is fully implemented
 
 ## 2. Repo footprint (blast radius)
 
-A wire-shape change (adding `signature`) is additive-only but must land in lockstep across the three vendored copies + their fixtures, per the hard rule in `CLAUDE.md`:
+A wire-shape change (adding `signature`) is additive-only but must land in lockstep across the three vendored copies + their fixtures, per the hard rule in [`AGENTS.md`](../../AGENTS.md#hard-rules):
 
 | Repo | Files | Change |
 |------|-------|--------|
